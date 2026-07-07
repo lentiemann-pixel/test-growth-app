@@ -13,3 +13,7 @@ test("growth with zero periods returns the principal", () => {
 test("growth throws for negative periods", () => {
   assert.throws(() => growth(100, 0.1, -1));
 });
+
+test("growth with a zero rate returns the principal regardless of periods", () => {
+  assert.equal(growth(100, 0, 5), 100);
+});
