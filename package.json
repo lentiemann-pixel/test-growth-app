@@ -1,0 +1,11 @@
+{
+  "name": "test-growth-app",
+  "version": "1.0.0",
+  "description": "A tiny app for calculating compound growth.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
